@@ -1,0 +1,19 @@
+{
+  "name": "Updated User",
+  "email": "testuser789456@example.com",
+  "password": "Test@123",
+  "title": "Mr",
+  "birth_date": "20",
+  "birth_month": "12",
+  "birth_year": "1988",
+  "firstname": "Updated",
+  "lastname": "User",
+  "company": "UpdatedCorp",
+  "address1": "456 Updated St",
+  "address2": "Suite 2",
+  "country": "India",
+  "zipcode": "400002",
+  "state": "Karnataka",
+  "city": "Bangalore",
+  "mobile_number": "9876543211"
+}

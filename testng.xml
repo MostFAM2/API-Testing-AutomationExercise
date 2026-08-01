@@ -1,0 +1,32 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="AutomationExercise API Test Suite">
+
+    <parameter name="browser" value="chrome"/>
+    <parameter name="env" value="test"/>
+
+    <test name="Product And Brand APIs">
+        <classes>
+            <class name="Tests.ProductsListAPITest"/>
+            <class name="Tests.BrandsListAPITest"/>
+        </classes>
+    </test>
+
+    <test name="Search Product APIs">
+        <classes>
+            <class name="Tests.SearchProductAPITest"/>
+        </classes>
+    </test>
+
+    <test name="Login APIs">
+        <classes>
+            <class name="Tests.VerifyLoginAPITest"/>
+        </classes>
+    </test>
+
+    <test name="User Account APIs">
+        <classes>
+            <class name="Tests.UserAccountAPITest"/>
+        </classes>
+    </test>
+
+</suite>

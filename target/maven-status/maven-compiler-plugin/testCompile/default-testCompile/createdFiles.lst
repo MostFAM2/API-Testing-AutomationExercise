@@ -1,0 +1,6 @@
+Tests\VerifyLoginAPITest.class
+Tests\BrandsListAPITest.class
+Tests\UserAccountAPITest.class
+Tests\SearchProductAPITest.class
+Tests\ProductsListAPITest.class
+Tests\BaseTest.class

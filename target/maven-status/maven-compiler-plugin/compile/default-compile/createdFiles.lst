@@ -1,0 +1,10 @@
+dtos\Product.class
+utils\AllureAttachment.class
+utils\PropertiesReader.class
+dtos\MessageResponse.class
+utils\JsonReader.class
+dtos\UserDetailResponse.class
+dtos\ProductsResponse.class
+dtos\User.class
+dtos\Brand.class
+dtos\BrandsResponse.class
